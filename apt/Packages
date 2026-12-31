@@ -1,10 +1,10 @@
 Package: vieos-settings
-Version: 3.0
+Version: 3.1
 Architecture: all
 Maintainer: Công ty TNHH Phần mềm và Dịch vụ VieTech <nhattiento2704@gmail.com>
 Depends: bash
 Description: Giao diện và thương hiệu VieOS
-Filename: ./vieos-settings_3.0_all.deb
-Size: 13244
-SHA256: ba34168abf1ad64f872b0542827a7df437ed33fb557eaebc9f3863270d2d78f3
+Filename: ./vieos-settings_3.1_all.deb
+Size: 13246
+SHA256: f718f8a3d050c199dcb6ebe3aa071b60848eaf854372b9881ae25d82027e9e14
 
