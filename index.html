@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VieOS - Hệ điều hành dựa trên Linux</title>
+<meta name="description" content="VieOS là hệ điều hành dựa trên Linux, phát triển bởi VieTech.">
+<style>
+:root{--bg:#f5f6fb;--card:#fff;--text:#1c2040;--mute:#5d6280;--accent:#3b5bdb}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1124;--card:#1a1d38;--text:#eef0ff;--mute:#a7abc9;--accent:#7c97ff}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+header{background:linear-gradient(135deg,#1b2a6b,#7a4fc4 60%,#e8739a);color:#fff;text-align:center;padding:64px 16px}
+header h1{font-size:3rem;line-height:1.2}
+.btn{display:inline-block;margin-top:24px;padding:12px 28px;border-radius:999px;background:#fff;color:#1b2a6b;font-weight:600;text-decoration:none}
+main{max-width:920px;margin:auto;padding:16px}
+h2{margin:40px 0 16px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border-radius:16px;padding:20px}
+.card p,li,footer{color:var(--mute)}
+ol{padding-left:20px}
+a{color:var(--accent);overflow-wrap:anywhere}
+footer{text-align:center;padding:40px 16px}
+</style>
+</head>
+<body>
+<header>
+  <svg width="88" height="88" viewBox="0 0 128 128" aria-hidden="true"><circle cx="64" cy="64" r="60" fill="#fff"/><path d="M32 36l32 58 32-58" fill="none" stroke="#3b5bdb" stroke-width="11" stroke-linejoin="round"/></svg>
+  <h1>VieOS</h1>
+  <p>Được xây dựng dựa trên Linux</p>
+  <a class="btn" id="download" href="#cai-dat">Sắp phát hành</a>
+</header>
+<main>
+  <h2>Tính năng</h2>
+  <div class="grid">
+    <div class="card"><h3>Giao diện hiện đại</h3><p>Desktop GNOME tông xanh da trời, dock phía dưới.</p></div>
+    <div class="card"><h3>Dùng thử trước khi cài</h3><p>Chạy trực tiếp từ USB hoặc file ISO, cài vào ổ cứng khi bạn muốn.</p></div>
+    <div class="card"><h3>Cập nhật dễ dàng</h3><p>VieOS Update giúp nhận bản vá và tính năng mới.</p></div>
+    <div class="card"><h3>Nền tảng Linux</h3><p>Dựa trên Ubuntu 26.04 LTS, kèm Firefox và các ứng dụng cơ bản.</p></div>
+  </div>
+
+  <h2>Yêu cầu máy tính</h2>
+  <div class="card"><ul>
+    <li>CPU 64-bit (x86_64), khuyến nghị 2 nhân trở lên</li>
+    <li>RAM: tối thiểu 6 GB</li>
+    <li>Ổ cứng trống: tối thiểu 25 GB</li>
+  </ul></div>
+
+  <h2 id="cai-dat">Cài đặt</h2>
+  <div class="card"><ol>
+    <li>Tải file VieOS.iso.</li>
+    <li>Ghi ISO ra USB bằng Rufus hoặc balenaEtcher.</li>
+    <li>Khởi động máy từ USB.</li>
+    <li>Mở trình cài đặt trên màn hình và làm theo hướng dẫn. Hãy sao lưu dữ liệu trước khi cài.</li>
+  </ol></div>
+
+  <h2>Nhà phát triển</h2>
+  <div class="card">
+    <h3>Công ty TNHH Phần mềm và Dịch vụ VieTech</h3>
+    <p>Email: <a href="mailto:nhattiento2704@gmail.com">nhattiento2704@gmail.com</a></p>
+    <p>Website: <a href="https://vieos-alpha.vercel.app">vieos.vercel.app</a></p>
+  </div>
+</main>
+<footer>© 2026 VieTech</footer>
+<script>
+// Dán link tải ISO vào đây khi phát hành
+const ISO_URL = "https://www.mediafire.com/file/q3fnw13c8skv249/VieOS.iso/file";
+if (ISO_URL) {
+  const b = document.getElementById("download");
+  b.href = ISO_URL;
+  b.target = "_blank";
+  b.rel = "noopener noreferrer";
+  b.textContent = "Tải VieOS";
+}
+</script>
+</body>
+</html>
